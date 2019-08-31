@@ -1,5 +1,5 @@
 1. Reboot into recovery mode by holding down the ***Shift*** key
-2. In the *GRU menu* select ****Advanced option for Ubuntu***
+2. In the *GRU menu*, select ****Advanced option for Ubuntu***
 
 ![GRU menu](https://github.com/gfatgithub/images/blob/master/GRUMenu.PNG)
 

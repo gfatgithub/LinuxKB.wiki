@@ -7,7 +7,7 @@
 
 ![Recovery mode](https://github.com/gfatgithub/images/blob/master/GRUMenu2.PNG)
 
-4. In *recovery* menu, select ***Drop to root shell prompt***
+4. In the *recovery* menu, select ***Drop to root shell prompt***
 
 ![Drop to root shell prompt](https://github.com/gfatgithub/images/blob/master/DropToRootShellPrompt.PNG)
 
@@ -50,7 +50,7 @@
  
 ![passwd](https://github.com/gfatgithub/images/blob/master/exit.PNG)
 
-11. In *recovery* menu, select ***Resume normal boot***
+11. In the *recovery* menu, select ***Resume normal boot***
 
 ![resume](https://github.com/gfatgithub/images/blob/master/resume.PNG)
 
